@@ -1,4 +1,4 @@
-month,starting_balance,interest_paid,principal_paid,new_balance,interest_rate,car_type
+month,starting_balance,interestPaid,principalPaid,new_balance,interest_rate,car_type
 1,34689.96,202.93,484.3,34205.66,0.0702,Toyota Sienna
 2,34205.66,200.1,487.13,33718.53,0.0702,Toyota Sienna
 3,33718.53,197.25,489.98,33228.55,0.0702,Toyota Sienna
